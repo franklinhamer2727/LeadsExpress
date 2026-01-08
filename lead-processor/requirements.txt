@@ -1,0 +1,5 @@
+flask==3.0.3
+gunicorn==22.0.0
+google-cloud-pubsub==2.23.0
+google-cloud-firestore==2.16.0
+google-auth==2.33.0
