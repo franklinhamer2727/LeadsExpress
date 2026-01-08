@@ -1,3 +1,7 @@
 Flask==3.0.3
 gunicorn==22.0.0
-google-cloud-pubsub==2.21.5
+google-cloud-pubsub==2.23.1
+google-cloud-firestore==2.16.1
+google-api-python-client==2.141.0
+google-auth==2.33.0
+google-api-core==2.19.1
